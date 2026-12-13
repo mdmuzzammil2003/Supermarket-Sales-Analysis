@@ -189,7 +189,52 @@ This project demonstrates an end-to-end data analytics workflow using Excel, SQL
 
 By applying these tools to a common retail dataset, the project showcases the ability to clean, analyse, visualize, and interpret business data to support data-driven decision-making.
 
----
+## Dashboard & Visualization Preview
+
+This section showcases the dashboards and visualizations developed during the project.
+
+### 1. Excel Sales Dashboard
+
+![Excel Dashboard](Screenshots/Excel_Dashboard.png)
+
+Created an interactive Excel dashboard using Pivot Tables, formulas and data analysis to explore sales performance across cities, product lines and customer segments.
+
+### 2. Power BI – Executive Overview
+
+![Executive Overview](Screenshots/PowerBI_Executive_Overview.png)
+
+
+The executive dashboard presents key performance indicators, monthly revenue trends, city-wise sales, payment methods and product line performance.
+
+### 3. Power BI – Product Analysis
+
+![Power BI Product Analysis](screenshots/PowerBI_Product_Analysis.png)
+
+This page explores gross income, quantity sold and product line performance across different branches and customer types.
+
+### 4. Python – Correlation Analysis
+
+![Correlation Heatmap](Screenshots/Python_Correlation_Heatmap.png)
+
+The correlation analysis explores relationships between transaction value, quantity, unit price, customer ratings and gross income.
+
+### 5. Python – Revenue Analysis
+
+![Python Revenue Analysis](screenshots/Python_Revenue_Analysis.png)
+
+Revenue distribution across product lines was visualized to identify the highest and lowest revenue-generating categories.
+
+### 6. Python – Monthly Sales Trend
+
+![Python Monthly Sales Trend](screenshots/Python_Monthly_Trend.png)
+
+Monthly revenue was analysed to understand changes in sales performance over the observation period.
+
+## 🎥 Power BI Dashboard Walkthrough
+
+Watch the dashboard walkthrough to explore the interactive dashboard, including the Executive Overview and Product Analysis pages.
+
+[▶️ Watch Power BI Dashboard Walkthrough](PowerBi/PowerBi_dashboard_recording.mp4)
 
 **Project Category:** Data Analytics / Business Intelligence
 
