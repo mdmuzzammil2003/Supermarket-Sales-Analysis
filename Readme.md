@@ -59,20 +59,26 @@ The dataset contains 1,000 supermarket transactions across three cities and six 
 ```text
 Supermarket-Sales-Analysis/
 │
-├── 01_Excel file: Excel Dashboard and Analysis
-│   
+├── Excel/
+│   └── Supermarket_Sales_Analysis.xlsx
 │
-├── 02_SQL file: SQL Queries
-│   
+├── SQL/
+│   ├── sql_dataset.sql
+│   └── sales_model.mwb
 │
-├── 03_Power BI Dashboard (.pbix)
-│   
+├── PowerBI/
+│   └── power bi.pbix
 │
-├── 04_Python Analysis Notebook (.ipynb)
-│   
+├── Python/
+│   └── Supermarket_Sales_Analysis_Python.ipynb
 │
-├── 05_Dataset/
-|    └──supermarket_sales.csv
+├── dataset/
+│   └── supermarket_sales.csv
+│
+├── screenshots/
+│   ├── Excel_Dashboard.png
+│   ├── PowerBI_Overview.png
+│   └── PowerBI_Analysis.png
 │
 └── README.md
 ```
